@@ -26,7 +26,7 @@ export default function About() {
             <div className="mt-5 flex items-center gap-3">
               <div className="flex-1 h-px bg-azure-grey/40" />
               <p className="text-xs font-sans text-ink-400 whitespace-nowrap tracking-wide">
-                Especialista TCC · ACT · PUC-RS
+              TCC · ACT · Pós-graduanda PUC-RS
               </p>
               <div className="flex-1 h-px bg-azure-grey/40" />
             </div>
@@ -59,12 +59,7 @@ export default function About() {
               acolhimento e cuidado.
             </p>
             <p className="reveal reveal-delay-3 font-sans font-light text-ink-600 leading-relaxed">
-              Sou especialista em Terapia Cognitivo-Comportamental (TCC) e
-              Terapia de Aceitação e Compromisso (ACT), com formações pelo Grupo
-              PBE — Faculdade FaCiência e pelo Beck Institute. Atualmente curso
-              pós-graduação em Emoções em Psicoterapia: Regulação Emocional e
-              Práticas Clínicas pela PUC-RS, aprofundando minha prática com
-              evidências científicas atuais.
+            Tenho formação em Terapia Cognitivo-Comportamental (TCC) e Terapia de Aceitação e Compromisso (ACT), com formações pelo Grupo PBE — Faculdade FaCiência e pelo Beck Institute. Atualmente curso pós-graduação em Emoções em Psicoterapia: Regulação Emocional e Práticas Clínicas pela PUC-RS, aprofundando minha prática com evidências científicas atuais.
             </p>
             <p className="reveal reveal-delay-4 font-sans font-light text-ink-600 leading-relaxed">
               Atendo adultos e adolescentes a partir de 15 anos que querem ir
